@@ -1,1 +1,1 @@
-Welcome to the OpenRepGrid wiki!
+For documentation see here: http://docs.openrepgrid.org/
